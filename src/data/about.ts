@@ -52,8 +52,8 @@ export const about = {
   career: [
     {
       stage: 'Now',
-      role: 'Chief Technology & AI Officer',
-      summary: 'MIO Group — SaaS, AI, Media and CX',
+      role: 'Chief Technology Officer',
+      summary: 'R Trading — Fintech',
       location: 'Madrid',
     },
     {
