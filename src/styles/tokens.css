@@ -7,7 +7,7 @@
   --pm-fw-medium: 600;
 
   /* ---------- Colour ---------- */
-  --pm-ink: #2e2e35; /* primary text, CTA fill — 13.5:1 on white */
+  --pm-ink: #162944; /* primary text, CTA fill — dark navy, 14.6:1 on white */
   /* The same colour as --pm-on-ink, as channels, so translucent variants can
      be written rgb(var(--pm-on-ink-rgb) / 0.4) without repeating the value. */
   --pm-on-ink-rgb: 250 250 250;
@@ -23,18 +23,18 @@
 
   /* Brand accent only: byline dot, accented word, eyebrows, pull-quote, nav
      hover.
-     NOTE: 3.31:1 on white — under the 4.5:1 AA bar, which an automated
+     NOTE: 3.43:1 on white — under the 4.5:1 AA bar, which an automated
      audit will flag for the 11-12px category labels and the form error text.
-     #bd5804 is the nearest value in this family that passes. */
-  --pm-red: #ee6100;
-  --pm-red-dark: #ee6100;
+     #c25408 is the nearest value in this family that passes. */
+  --pm-red: #e56309;
+  --pm-red-dark: #e56309;
 
   /* The rest of the red ramp. Only the lab canvases use these, but they live
      here so that every colour in the project is declared in one file. */
-  --pm-red-ember: #ef8304;
-  --pm-red-tint: #fb9a55;
+  --pm-red-ember: #e6820d;
+  --pm-red-tint: #f59b5b;
 
-  --pm-ink-hover: #1b1420; /* primary button hover */
+  --pm-ink-hover: #0c1624; /* primary button hover */
 
   /* ---------- Layout ---------- */
   --pm-page-max: 1280px;
