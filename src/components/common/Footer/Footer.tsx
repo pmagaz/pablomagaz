@@ -16,7 +16,6 @@ export default function Footer({ year }: FooterProps) {
       <div className="pm-container pm-footer__inner">
         <div className="pm-footer__identity">
           <span className="pm-footer__name">{site.name}</span>
-          <span className="pm-footer__role">{site.role}</span>
         </div>
 
         <nav className="pm-footer__links" aria-label="Footer">

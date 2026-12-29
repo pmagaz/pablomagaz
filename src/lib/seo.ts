@@ -64,7 +64,6 @@ export function personSchema(siteUrl: URL | undefined): string {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: site.name,
-    jobTitle: site.role,
     description: site.description,
     // No email until a real address is confirmed — structured data is public.
     url: siteUrl?.href,
