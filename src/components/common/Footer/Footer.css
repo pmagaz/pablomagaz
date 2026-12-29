@@ -27,6 +27,10 @@
   color: var(--pm-ink);
 }
 
+.pm-footer__role {
+  color: var(--pm-muted);
+}
+
 .pm-footer__links {
   display: flex;
   flex-wrap: wrap;

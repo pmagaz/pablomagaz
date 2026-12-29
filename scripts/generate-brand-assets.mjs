@@ -62,11 +62,13 @@ async function main() {
   <defs>
     <style>
       .name { font-family: sans-serif; font-size: 74px; font-weight: 600; letter-spacing: -3px; fill: ${ON_INK}; }
+      .role { font-family: sans-serif; font-size: 25px; font-weight: 600; letter-spacing: 5px; fill: #9a9aa2; }
     </style>
   </defs>
   <rect width="1200" height="630" fill="${INK}"/>
   <circle cx="82" cy="188" r="11" fill="${RED}"/>
   <text class="name" x="78" y="330">Pablo Magaz</text>
+  <text class="role" x="82" y="400">CHIEF TECHNICAL OFFICER</text>
 </svg>`;
 
   const portrait = await sharp(resolve(root, 'src/assets/images/pablo-hero.png'))

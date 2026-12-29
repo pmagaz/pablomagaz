@@ -41,11 +41,13 @@ const social: readonly SocialLink[] = [
 
 export const site = {
   name: 'Pablo Magaz',
+  role: 'Chief Technology Officer',
   /** Used in <title> on the home page and as the OG site name. */
-  title: 'Pablo Magaz',
+  title: 'Pablo Magaz — Chief Technology Officer',
   description:
-    'Pablo Magaz builds engineering teams that deliver and guides organizations through the transition to the Agentic AI era.',
+    'Pablo Magaz is a Chief Technology Officer building engineering teams that deliver and guiding organizations through the transition to the Agentic AI era.',
   email: 'hola@pablomagaz.com',
+  authorBio: 'Chief Technology Officer',
   /** GA4 measurement id. Only loaded in production builds. */
   analyticsId: 'G-1WMZ9FNRR3',
   nav,
